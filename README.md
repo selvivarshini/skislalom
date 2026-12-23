@@ -251,3 +251,10 @@ Open the `index.html` file in a supported web browser.
 ### 5. Start Playing
 Once the game loads, use the available keyboard controls to play and navigate through the skiing course.
 
+## Conclusion
+
+The Ski Slalom game is a sports-based web application developed using HTML, CSS, and JavaScript. It provides an interactive skiing experience where players navigate through gates, avoid obstacles, and manage their speed.
+
+The game includes player movement, scoring, and multiple difficulty levels to make gameplay interesting and challenging. It also encourages concentration, coordination, and quick decision-making.
+
+Overall, the project demonstrates how web technologies can be used to develop an interactive sports game. Future improvements can make the game more engaging by introducing additional features and challenges.
