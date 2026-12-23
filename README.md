@@ -75,3 +75,38 @@ The main objective of the Ski Slalom game is to navigate the skier through a ser
 ### Player Challenges
 
 Players must make quick decisions and control their movements carefully to complete the skiing course. Each level provides different challenges that test the player's speed, timing, and coordination.
+## System Requirements
+
+The Ski Slalom game runs in a modern web browser and does not require any special software installation.
+
+### Hardware Requirements
+- Computer or laptop.
+- Keyboard for game controls.
+- Minimum 4 GB RAM recommended.
+- Basic graphics support.
+
+### Software Requirements
+- Windows, Linux, or macOS.
+- Visual Studio Code.
+- HTML5-supported web browser.
+- HTML, CSS, and JavaScript support.
+## System Requirements
+
+The Ski Slalom game runs in a modern web browser and does not require any special software installation.
+
+### Hardware Requirements
+- Computer or laptop.
+- Keyboard for game controls.
+- Minimum 4 GB RAM recommended.
+- Basic graphics support.
+
+### Software Requirements
+- Windows, Linux, or macOS.
+- Visual Studio Code.
+- HTML5-supported web browser.
+- HTML, CSS, and JavaScript support.
+
+### Development Environment
+The project is developed using Visual Studio Code. HTML is used for the game structure, CSS for styling, and JavaScript for game functionality.
+
+
