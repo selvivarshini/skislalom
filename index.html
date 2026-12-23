@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071827">
+  <title>Whiteout — Ski Slalom Championship</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="brand-bar">
+      <a class="brand" href="#" aria-label="Whiteout home" id="brand-home">
+        <span class="brand-mark">W</span>
+        <span>WHITEOUT<span class="brand-sub">SKI SLALOM CHAMPIONSHIP</span></span>
+      </a>
+      <div class="top-right">
+        <div class="record-chip"><span class="record-star">★</span> PERSONAL BEST <b id="best-score">0</b></div>
+        <button class="icon-button" id="sound-button" aria-label="Toggle sound" title="Toggle sound">♫ <span id="sound-label">SOUND ON</span></button>
+      </div>
+    </header>
+
+    <section class="view active" id="start-screen">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> THE MOUNTAIN IS YOURS</p>
+        <h1>Find your<br><span>fast line.</span></h1>
+        <p class="hero-description">Four runs. One championship. Carve through the gates, hold your edge, and earn your place on the summit.</p>
+        <button class="primary-button" id="play-button">RACE NOW <span>→</span></button>
+        <p class="micro-copy">NO DOWNLOAD · JUST YOU & THE MOUNTAIN</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-glow"></div><div class="peak peak-back"></div><div class="peak peak-front"></div>
+        <div class="hero-slope"></div><div class="hero-track track-one"></div><div class="hero-track track-two"></div>
+        <div class="hero-gate gate-red"><i></i><i></i></div><div class="hero-gate gate-blue"><i></i><i></i></div>
+        <div class="hero-skier"><span></span><i></i></div>
+        <div class="hero-label label-speed"><b>84</b><span>KM/H</span></div>
+        <div class="hero-label label-run"><b>01</b><span>THE FIRST DROP</span></div>
+        <div class="art-snow snow-a"></div><div class="art-snow snow-b"></div><div class="art-snow snow-c"></div>
+      </div>
+      <div class="home-bottom"><span>01 — 04</span><span>ALTITUDE: 2,840 M</span><span>EST. 1968 · THE NORTH FACE</span></div>
+    </section>
+
+    <section class="view content-view" id="instructions-screen">
+      <div class="section-heading">
+        <p class="eyebrow">BEFORE THE DROP</p>
+        <h2>Own every turn.</h2>
+        <p>Thread the gates. Keep your balance. Save enough in the tank for the finish.</p>
+      </div>
+      <div class="instruction-grid">
+        <article class="instruction-card"><span class="key-icon">←</span><div><h3>Carve your line</h3><p>Use <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> to steer. Soft turns keep your balance steady.</p></div></article>
+        <article class="instruction-card"><span class="key-icon">↑</span><div><h3>Find your speed</h3><p>Hold <kbd>↑</kbd> / <kbd>W</kbd> to push harder. Boost drains stamina; <kbd>↓</kbd> / <kbd>S</kbd> brakes.</p></div></article>
+        <article class="instruction-card"><span class="key-icon gate-key">✣</span><div><h3>Hit the gates</h3><p>Pass between both poles for <b>+100</b>. Clean streaks build a combo. Missing a gate costs <b>100</b>.</p></div></article>
+        <article class="instruction-card"><span class="key-icon hazard-key">!</span><div><h3>Stay upright</h3><p>Avoid trees, rocks, and moving hazards. You have three lives; a crash costs <b>150</b>.</p></div></article>
+      </div>
+      <div class="content-actions"><button class="text-button" data-screen="start-screen">← BACK</button><button class="primary-button" id="instructions-continue">CHOOSE YOUR RUN <span>→</span></button></div>
+    </section>
+
+    <section class="view content-view" id="levels-screen">
+      <div class="section-heading">
+        <p class="eyebrow">THE CHAMPIONSHIP</p>
+        <h2>Pick your mountain.</h2>
+        <p>Finish each run to unlock the next. Your best score follows you all the way up.</p>
+      </div>
+      <div class="level-grid" id="level-grid"></div>
+      <div class="content-actions"><button class="text-button" data-screen="instructions-screen">← INSTRUCTIONS</button><span class="unlock-note">COMPLETE A RUN TO UNLOCK THE NEXT</span></div>
+    </section>
+
+    <section class="view game-view" id="game-screen">
+      <div class="game-topline">
+        <div class="run-name"><span class="live-dot"></span><span id="hud-level-name">ALPINE INTRO</span><small>CHAMPIONSHIP SERIES</small></div>
+        <div class="race-stats">
+          <div class="stat"><span>SCORE</span><b id="hud-score">00000</b></div>
+          <div class="stat"><span>TIME</span><b id="hud-time">00:00</b></div>
+          <div class="stat"><span>PASSED / LEFT</span><b id="hud-gates">0 / 8</b></div>
+          <div class="stat"><span>TOTAL</span><b id="hud-total-score">00000</b></div>
+          <div class="stat"><span>LIVES</span><b id="hud-lives" class="lives">♥ ♥ ♥</b></div>
+        </div>
+        <div class="game-actions"><button id="pause-button" class="game-button">Ⅱ <span>PAUSE</span></button><button id="restart-button" class="game-button">↻ <span>RESTART</span></button></div>
+      </div>
+      <div class="course-frame">
+        <canvas id="game-canvas" width="1000" height="620" aria-label="Ski slalom game course"></canvas>
+        <div class="canvas-badge badge-speed"><span>KM/H</span><b id="hud-speed">0</b></div>
+        <div class="canvas-badge badge-stamina"><span>STAMINA</span><div class="meter"><i id="stamina-meter"></i></div></div>
+        <div class="canvas-badge badge-balance"><span>BALANCE</span><div class="meter"><i id="balance-meter"></i></div></div>
+        <div class="course-notice" id="course-notice"></div>
+        <div class="pause-overlay hidden" id="pause-overlay"><div class="pause-card"><span class="pause-symbol">Ⅱ</span><p class="eyebrow">TAKE A BREATH</p><h2>Run paused</h2><p>Your line is right where you left it.</p><button class="primary-button" id="resume-button">BACK TO THE RUN <span>→</span></button></div></div>
+      </div>
+      <div class="game-foot"><span>↑ BOOST &nbsp;·&nbsp; ↓ BRAKE &nbsp;·&nbsp; A/D OR ←/→ CARVE</span><span id="combo-label">CLEAN RUN. STAY SHARP.</span><span>ESC / SPACE TO PAUSE</span></div>
+    </section>
+
+    <section class="view result-view" id="complete-screen">
+      <div class="result-emblem">✓</div><p class="eyebrow" id="complete-kicker">RUN COMPLETE</p>
+      <h2 id="complete-title">Clean skiing.</h2><p class="result-copy" id="complete-copy"></p>
+      <div class="result-score"><span>RUN SCORE</span><b id="complete-score">0</b><small id="complete-bonus"></small></div>
+      <div class="result-actions"><button class="text-button" id="complete-menu">LEVEL SELECT</button><button class="primary-button" id="complete-next">NEXT RUN <span>→</span></button></div>
+    </section>
+
+    <section class="view result-view" id="gameover-screen">
+      <div class="result-emblem fail-emblem">×</div><p class="eyebrow">THE MOUNTAIN WINS THIS ROUND</p>
+      <h2>Back to the top.</h2><p class="result-copy">That run is over, but the summit isn't going anywhere. Reset your line and give it another go.</p>
+      <div class="result-score"><span>RUN SCORE</span><b id="failed-score">0</b><small id="failed-gates"></small></div>
+      <div class="result-actions"><button class="text-button" id="gameover-menu">LEVEL SELECT</button><button class="primary-button" id="retry-button">RETRY RUN <span>↻</span></button></div>
+    </section>
+
+    <section class="view result-view victory-view" id="victory-screen">
+      <div class="trophy" aria-hidden="true"><span>★</span></div><p class="eyebrow">FOUR SUMMITS. ONE CHAMPION.</p>
+      <h2>You own the mountain.</h2><p class="result-copy">A perfect championship run. The gates, the storms, the final drop — all yours.</p>
+      <div class="result-score"><span>CHAMPIONSHIP SCORE</span><b id="victory-score">0</b><small id="victory-best">NEW PERSONAL BEST</small></div>
+      <div class="result-actions"><button class="text-button" id="victory-menu">LEVEL SELECT</button><button class="primary-button" id="victory-replay">RACE AGAIN <span>↻</span></button></div>
+    </section>
+    <footer class="app-footer"><span>WHITEOUT <b>© 2025</b></span><span>BUILT FOR THE LOVE OF THE LINE <i>✦</i></span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
