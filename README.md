@@ -199,6 +199,25 @@ JavaScript is used to implement player movement, game logic, scoring, and intera
 Visual Studio Code is used as the development environment for creating and editing the project files.
 
 ### 5. Web Browser
-A modern web browser is used to run and play the game.
+A modern web browser is used to run and play the game.## Game Architecture
+
+The Ski Slalom game follows a simple structure where different components work together to provide the complete gameplay experience.
+
+### 1. User Interface
+Displays the game screen, skiing environment, score, and other game information.
+
+### 2. Input Handling
+Receives keyboard inputs from the player to control the skier.
+
+### 3. Game Logic
+Manages player movement, gate navigation, obstacle handling, and gameplay rules.
+
+### 4. Scoring System
+Tracks the player's performance and updates the score during gameplay.
+
+### 5. Level Management
+Controls the progression of the game through different difficulty levels.
+
+These components work together to provide an interactive skiing experience.
 
 
