@@ -171,5 +171,16 @@ Ski Slalom is a sports-based browser game where players control a skier through 
 The game provides an interactive environment with keyboard controls, a scoring system, and multiple difficulty levels. Players must use proper timing and direction to complete the course successfully.
 
 The game is developed using HTML, CSS, and JavaScript to provide an enjoyable and responsive gameplay experience.
+## Project Objectives
+
+The main objectives of the Ski Slalom game are:
+
+1. To develop an interactive sports-based browser game.
+2. To provide simple and easy-to-use keyboard controls.
+3. To improve player coordination and concentration.
+4. To create challenging skiing courses with gates and obstacles.
+5. To provide a scoring system to measure player performance.
+6. To introduce multiple levels with increasing difficulty.
+7. To provide an enjoyable and engaging gaming experience.
 
 
