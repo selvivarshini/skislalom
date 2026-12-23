@@ -182,5 +182,23 @@ The main objectives of the Ski Slalom game are:
 5. To provide a scoring system to measure player performance.
 6. To introduce multiple levels with increasing difficulty.
 7. To provide an enjoyable and engaging gaming experience.
+## Technologies Used
+
+The Ski Slalom game is developed using the following web technologies.
+
+### 1. HTML
+HTML is used to create the basic structure and elements of the game.
+
+### 2. CSS
+CSS is used to design the game interface, layout, colours, and visual appearance.
+
+### 3. JavaScript
+JavaScript is used to implement player movement, game logic, scoring, and interactions.
+
+### 4. Visual Studio Code
+Visual Studio Code is used as the development environment for creating and editing the project files.
+
+### 5. Web Browser
+A modern web browser is used to run and play the game.
 
 
