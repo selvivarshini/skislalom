@@ -1,0 +1,77 @@
+# 🎿 Ski Slalom Game
+
+## 📌 Project Description
+Ski Slalom is a 2D sports game developed using HTML5, CSS, and JavaScript. The player controls a skier and navigates through different gates while balancing speed and turning. The main objective is to pass through all the gates, avoid obstacles, and complete each level successfully.
+
+## 🎮 Game Features
+- Four playable levels.
+- Increasing difficulty in each level.
+- Smooth skier movement and turning.
+- Gate navigation and obstacle avoidance.
+- Score and timer tracking.
+- Collision detection.
+- Win and lose conditions.
+- Restart option.
+- Interactive 2D game environment.
+
+## 🕹️ Gameplay
+The player must navigate through the ski course by passing between gates and avoiding obstacles. Players need to maintain proper speed and turning to complete each level.
+
+## 📚 Levels
+- **Level 1:** Introduction to basic skiing and gate navigation.
+- **Level 2:** Improved difficulty with additional obstacles.
+- **Level 3:** More challenging gate arrangements and movement.
+- **Level 4:** Advanced skiing challenge with increased difficulty.
+
+## 💻 Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- HTML5 Canvas
+
+## 📂 Project Structure
+```text
+SkiSlalom/
+│
+├── index.html
+├── style.css
+├── game.js
+└── README.md
+```
+
+## 🚀 How to Run the Game
+1. Download or clone the repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` in a web browser.
+4. Start playing the Ski Slalom game.
+
+## 🎯 Objective
+To successfully navigate through all gates, avoid obstacles, balance speed and turning, and complete all four levels.
+
+## 👩‍💻 Developed By
+**Project Name:** Ski Slalom Game
+
+**Category:** Sports
+
+**Difficulty:** Medium
+
+---
+
+Enjoy playing Ski Slalom!
+
+## Game Objectives
+
+The main objective of the Ski Slalom game is to navigate the skier through a series of gates while maintaining proper speed and direction.
+
+### Objectives
+
+1. Navigate through all the skiing gates.
+2. Avoid obstacles on the skiing course.
+3. Maintain balance while turning.
+4. Complete each level successfully.
+5. Achieve a better score.
+6. Finish the skiing challenge within the given time.
+
+### Player Challenges
+
+Players must make quick decisions and control their movements carefully to complete the skiing course. Each level provides different challenges that test the player's speed, timing, and coordination.
