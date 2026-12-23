@@ -49,4 +49,21 @@ The testing objectives include:
 4. **Score Calculation:** Verify that points are updated correctly.
 5. **Timer Functionality:** Check whether the game timer works properly.
 6. **Level Progression:** Verify that players can move to the next level after completing the required objectives.
-7. **Game Performance:** Check whether the game runs smoothly without major errors.
+## 3. Types of Testing
+
+Different types of testing are considered to check the quality and performance of the Ski Slalom game.
+
+### 1. Functional Testing
+Checks whether the game features, player movement, scoring, and level progression work correctly.
+
+### 2. Usability Testing
+Checks whether the game is easy to understand and play.
+
+### 3. Compatibility Testing
+Checks whether the game works properly in supported web browsers and operating systems.
+
+### 4. Performance Testing
+Checks whether the game runs smoothly without unnecessary delays or interruptions.
+
+### 5. Error Testing
+Helps identify problems in gameplay and ensures that errors are corrected.
