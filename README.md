@@ -150,5 +150,19 @@ Touch controls can be added to support smartphones and tablets.
 
 ### 6. New Obstacles
 Different types of obstacles and challenging skiing paths can be included.
+## Project Scope
+
+The Ski Slalom game is designed to provide an interactive skiing experience through a web browser. The player navigates a skier through a course by passing gates, avoiding obstacles, and controlling speed.
+
+The project focuses on the following areas:
+
+1. Providing simple player movement controls.
+2. Creating an engaging skiing environment.
+3. Supporting gate navigation and obstacle avoidance.
+4. Maintaining a score system to track player performance.
+5. Providing different levels of difficulty.
+6. Improving player coordination, concentration, and timing skills.
+
+The project can be expanded in the future with additional levels, improved graphics, and new gameplay features.
 
 
