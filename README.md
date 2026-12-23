@@ -129,5 +129,26 @@ The game is tested to identify errors and verify its functionality.
 
 ### 6. Completion
 The final game is reviewed to ensure that the main features work correctly.
+## Future Enhancements
+
+The Ski Slalom game can be improved in the future by adding more features to make gameplay more interesting and enjoyable.
+
+### 1. New Game Levels
+Additional levels with different difficulty settings can be introduced.
+
+### 2. Improved Graphics
+The skiing environment and visual effects can be enhanced.
+
+### 3. Sound Effects
+Background music and skiing sound effects can be added.
+
+### 4. Leaderboard System
+A leaderboard can be introduced to display the highest player scores.
+
+### 5. Mobile Support
+Touch controls can be added to support smartphones and tablets.
+
+### 6. New Obstacles
+Different types of obstacles and challenging skiing paths can be included.
 
 
