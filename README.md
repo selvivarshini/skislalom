@@ -219,5 +219,17 @@ Tracks the player's performance and updates the score during gameplay.
 Controls the progression of the game through different difficulty levels.
 
 These components work together to provide an interactive skiing experience.
+## Game Limitations
+
+Although the Ski Slalom game provides an enjoyable gaming experience, it has some limitations.
+
+1. The game requires a supported web browser to run.
+2. Gameplay depends on keyboard input.
+3. The player must practice to improve movement and timing.
+4. The available skiing environment may have limited variations.
+5. The game may not provide the same experience as a real skiing simulation.
+6. Performance may vary depending on the device and browser.
+
+These limitations can be improved through future updates and additional features.
 
 
