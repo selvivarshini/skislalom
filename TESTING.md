@@ -37,3 +37,16 @@ The testing objectives include:
 5. **Timer Functionality:** Check whether the game timer works properly.
 6. **Level Progression:** Verify that players can move to the next level after completing the required objectives.
 7. **Game Performance:** Check whether the game runs smoothly without major errors.
+## 2. Testing Objectives
+
+The main objective of testing the Ski Slalom game is to check whether the game works correctly and provides a smooth playing experience.
+
+The testing objectives include:
+
+1. **Player Movement:** Check whether the skier moves correctly in both directions.
+2. **Gate Navigation:** Verify that the player can pass through the skiing gates.
+3. **Obstacle Detection:** Check whether obstacles are identified during gameplay.
+4. **Score Calculation:** Verify that points are updated correctly.
+5. **Timer Functionality:** Check whether the game timer works properly.
+6. **Level Progression:** Verify that players can move to the next level after completing the required objectives.
+7. **Game Performance:** Check whether the game runs smoothly without major errors.
