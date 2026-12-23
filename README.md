@@ -232,4 +232,22 @@ Although the Ski Slalom game provides an enjoyable gaming experience, it has som
 
 These limitations can be improved through future updates and additional features.
 
+## Installation and Setup
+
+Follow these steps to run the Ski Slalom game on your computer.
+
+### 1. Download the Project
+Download or clone the Ski Slalom project from the GitHub repository.
+
+### 2. Open the Project
+Open the downloaded project folder using Visual Studio Code.
+
+### 3. Check Project Files
+Make sure the required files, such as `index.html`, `style.css`, and `game.js`, are available.
+
+### 4. Open the Game
+Open the `index.html` file in a supported web browser.
+
+### 5. Start Playing
+Once the game loads, use the available keyboard controls to play and navigate through the skiing course.
 
